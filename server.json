@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ro.easycheck/easycheck",
+  "title": "EasyCheck România",
+  "description": "Guest registration, self check-in, channel manager and invoicing for Romanian rentals.",
+  "version": "1.0.0",
+  "websiteUrl": "https://easycheck.ro",
+  "repository": {
+    "url": "https://github.com/goldservicesrl/easycheck-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://easycheck.ro/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token from your EasyCheck account (Settings > AI Assistant), or connect with OAuth 2.0.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
