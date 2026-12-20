@@ -49,3 +49,8 @@ in the Claude Connectors Directory as EasyCheck România.
 ## Support
 
 contact@easycheck.ro · https://easycheck.ro
+
+## License
+
+MIT, see [LICENSE](LICENSE). The license covers only the documentation and manifest files in
+this repository, not the EasyCheck product or its source code.
