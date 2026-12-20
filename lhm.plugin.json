@@ -4,10 +4,7 @@
   "version": "1.0.1",
   "description": "Remote MCP server for EasyCheck România — guest registration, self check-in, channel manager and invoicing for Romanian rentals.",
   "homepage": "https://easycheck.ro",
-  "author": {
-    "name": "GOLDSERVICE SRL",
-    "url": "https://easycheck.ro"
-  },
+  "author": "GOLDSERVICE SRL",
   "tags": [
     "hospitality",
     "property-management",
@@ -24,11 +21,7 @@
       "description": "Remote Streamable HTTP server. Sign in with OAuth (EasyCheck Pro account holder), or send a per-account Bearer token created in EasyCheck under Settings > AI Assistant (Authorization: Bearer YOUR_TOKEN). Documentation: https://easycheck.ro/docs/mcp",
       "connection": {
         "type": "http",
-        "url": "https://easycheck.ro/mcp",
-        "auth": {
-          "type": "oauth2",
-          "scope": "mcp:citire mcp:scriere offline_access"
-        }
+        "url": "https://easycheck.ro/mcp"
       }
     }
   ],
@@ -532,5 +525,6 @@
         }
       }
     }
-  ]
+  ],
+  "authorUrl": "https://easycheck.ro"
 }
